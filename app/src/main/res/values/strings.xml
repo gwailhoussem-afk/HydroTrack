@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HydroTrack</string>
+    <string name="onboarding_title">Welcome to HydroTrack</string>
+    <string name="age">Age</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="activity_level">Activity Level</string>
+    <string name="activity_low">Low</string>
+    <string name="activity_medium">Medium</string>
+    <string name="activity_high">High</string>
+    <string name="gender_optional">Gender (Optional)</string>
+    <string name="start">Start</string>
+    <string name="error_invalid_age">Please enter a valid age</string>
+    <string name="error_invalid_weight">Please enter a valid weight</string>
+</resources>

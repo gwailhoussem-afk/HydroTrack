@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">هيدرو تراك</string>
+    <string name="onboarding_title">مرحباً بك في هيدرو تراك</string>
+    <string name="age">العمر</string>
+    <string name="weight">الوزن (كجم)</string>
+    <string name="activity_level">مستوى النشاط</string>
+    <string name="activity_low">منخفض</string>
+    <string name="activity_medium">متوسط</string>
+    <string name="activity_high">عالي</string>
+    <string name="gender_optional">الجنس (اختياري)</string>
+    <string name="start">ابدأ</string>
+    <string name="error_invalid_age">الرجاء إدخال عمر صحيح</string>
+    <string name="error_invalid_weight">الرجاء إدخال وزن صحيح</string>
+</resources>
